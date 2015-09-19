@@ -1,6 +1,6 @@
-# Features:
+## Features:
 
-## Main
+### Main
 
 - [ ] push notifications
 - [ ] useable on mobile
