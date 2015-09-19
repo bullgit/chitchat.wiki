@@ -3,6 +3,7 @@
 ### Main
 
 - [ ] push notifications
+  - [ ] Sound on new message
 - [ ] useable on mobile
   - [x] viewport meta tag
 - [ ] one-time sign in
