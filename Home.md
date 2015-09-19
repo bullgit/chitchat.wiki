@@ -7,5 +7,5 @@ You'll find the different methodologies / requirements  we use at bullgit to bui
 - Technologies
  - [CSS](https://github.com/bullgit/chitchat/wiki/CSS)
 - Documentation
- - [Inspirations]()
- - [Features]()
+ - [Inspirations](https://github.com/bullgit/chitchat/wiki/Inspirations)
+ - [Features](https://github.com/bullgit/chitchat/wiki/Features)
