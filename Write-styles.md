@@ -8,14 +8,14 @@ We decided to use vanilla CSS to create Chitchat, and to keep things clear, we d
 To write our components and keep css grouped we chain classes like this : 
 ```css
     .user {
-    // css
+      /* CSS Awesomeness */
     }    
 
     .user .-profile {
-    // css
+      /* CSS Awesomeness */
     }    
 
     .user .-profile .-avatar{
-    // css
+      /* CSS Awesomeness */
     }    
 ```
