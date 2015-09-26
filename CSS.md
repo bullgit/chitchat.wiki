@@ -1,6 +1,6 @@
 # CSS at Chitchat
 
-We decided to use vanilla CSS to create Chitchat, and to keep things clear, we decided to use our own methodology called **Light BEM**
+We decided to use SCSS to create Chitchat, and to keep things clear, we decided to use our own methodology called **Light BEM**
 
 - [Chain classes](#chain-classes)
 
